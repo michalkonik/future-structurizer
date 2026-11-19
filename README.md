@@ -1,4 +1,4 @@
-# Our Finances: a long-term decision planner
+# A long-term decision planner
 
 A private planning app for two people to compare big money decisions over decades: pay cash or take credit while
 savings stay invested, rent or buy, when to retire, what kids cost, how a crypto trading plan plays out. It shows the
